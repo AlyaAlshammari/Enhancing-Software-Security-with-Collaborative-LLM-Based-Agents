@@ -1,5 +1,4 @@
-# CS702
-The Final Project of Software Architecture and Design | COURSE-CS702
+
 # Enhancing Software Security with Collaborative LLM-Based Agents
 
 This project demonstrates a framework combining multiple GPT-4-based agents to automate secure code generation, vulnerability analysis, and iterative security refinement. It also evaluates the quality of generated code using the CoNaLa dataset and BLEU score.
@@ -12,4 +11,13 @@ This project demonstrates a framework combining multiple GPT-4-based agents to a
 
 
 
+
+👤 *Author*
+
+* **Alya Monif**
+* The Final Project of Software Architecture and Design | COURSE-CS702*
+
+📜 *License*
+
+This project is for academic and research use only.
 
